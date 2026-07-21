@@ -1,9 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Budget Tracker logo">
-  <rect width="96" height="96" rx="24" fill="#EEF2FF" />
-  <path d="M28 34h40a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8V42a8 8 0 0 1 8-8Z" fill="#4F46E5" />
-  <path d="M34 44h28" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
-  <path d="M34 54h16" stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" />
-  <path d="M34 64h10" stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" />
-  <path d="M22 32V26a8 8 0 0 1 8-8h12" stroke="#4F46E5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M30 20h6" stroke="#4F46E5" stroke-width="5" stroke-linecap="round" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Budget Tracker logo">
+  <rect width="120" height="120" rx="28" fill="#F8F5FF" />
+  <g stroke="#7C3AED" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12" y="16" width="34" height="34" rx="6" />
+    <path d="M24 22h16" />
+    <path d="M24 30h16" />
+    <path d="M24 38h10" />
+    <path d="M64 20h34v28a6 6 0 0 1-6 6H70a6 6 0 0 1-6-6V20Z" />
+    <path d="M76 28h18" />
+    <path d="M76 36h18" />
+    <path d="M76 44h10" />
+    <path d="M20 68h24v18H20z" />
+    <path d="M24 76h16" />
+    <path d="M24 84h10" />
+    <path d="M68 70h30v10H68z" />
+    <path d="M68 84h20v10H68z" />
+    <path d="M75 58v16" />
+    <path d="M86 58v16" />
+    <path d="M75 58h16" />
+    <path d="M46 58l12 16 18-22" />
+    <path d="M46 68l12 12 18-12" />
+    <circle cx="52" cy="100" r="8" />
+    <circle cx="72" cy="100" r="8" />
+    <path d="M58 100h10" />
+  </g>
 </svg>
