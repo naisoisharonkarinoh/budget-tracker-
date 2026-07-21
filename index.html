@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A polished budget tracker concept that helps you visualize monthly spending and savings goals." />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta property="og:title" content="Budget Tracker" />
+    <meta property="og:description" content="A clean budget tracker landing page with a simple monthly overview and savings focus." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://naisoisharonkarinoh.github.io/budget-tracker-site/og-image.svg" />
+    <meta property="og:url" content="https://naisoisharonkarinoh.github.io/budget-tracker-site/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Budget Tracker" />
+    <meta name="twitter:description" content="A clean budget tracker landing page with a simple monthly overview and savings focus." />
+    <meta name="twitter:image" content="https://naisoisharonkarinoh.github.io/budget-tracker-site/og-image.svg" />
+    <title>Budget Tracker</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Budget Tracker</p>
+          <h1>See your money clearly before it slips away.</h1>
+          <p class="lead">
+            This project is a simple budget dashboard that helps you keep track of monthly income,
+            spending, and savings goals in one calm place.
+          </p>
+          <a class="primary-link" href="#overview">Explore the plan</a>
+        </div>
+        <div class="hero-card" aria-label="Budget summary preview">
+          <div class="card-label">This month</div>
+          <div class="big-number">$2,480</div>
+          <div class="progress-row">
+            <span>Saved</span>
+            <strong>68%</strong>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill"></div>
+          </div>
+        </div>
+      </header>
+
+      <main id="overview">
+        <section class="stats-grid" aria-label="Key budget highlights">
+          <article class="stat-card">
+            <h2>Income</h2>
+            <p>$4,200</p>
+          </article>
+          <article class="stat-card">
+            <h2>Expenses</h2>
+            <p>$1,720</p>
+          </article>
+          <article class="stat-card">
+            <h2>Remaining</h2>
+            <p>$2,480</p>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel">
+            <div class="panel-heading">
+              <h3>Monthly goals</h3>
+              <span>3 active</span>
+            </div>
+            <ul class="goal-list">
+              <li><span>Emergency fund</span><strong>+$300</strong></li>
+              <li><span>Travel fund</span><strong>+$150</strong></li>
+              <li><span>Debt payoff</span><strong>+$120</strong></li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <h3>Recent activity</h3>
+              <span>Updated today</span>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Groceries</td>
+                  <td>-$84</td>
+                </tr>
+                <tr>
+                  <td>Paycheck</td>
+                  <td>+$2,100</td>
+                </tr>
+                <tr>
+                  <td>Utilities</td>
+                  <td>-$62</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
