@@ -7,13 +7,16 @@ This project is a simple, polished landing page for a budget tracker that I buil
 - A simple budget summary card and stat panels
 - A clean visual design for future budget tracking features
 - Title, favicon, and social sharing meta tags for a better preview when shared online
+- `budget-logic.js`: console-only budget math — sample expenses, high-spending
+  flags, a loop-based total, and an over/under budget check. Not wired up to
+  the page yet; the goal this week was proving the logic works before it
+  touches the DOM.
 
 ## What is coming next
+- Connecting `budget-logic.js` to the page so totals and flags render live
 - Interactive JavaScript features for adding and editing transactions
 - Dynamic calculations for spending, savings, and balance updates
 - More detailed charts and category-based tracking
-
-> JavaScript functionality starts next week, so this version focuses on the visual structure and presentation.
 
 ## Live preview
 The site is prepared for GitHub Pages deployment.
